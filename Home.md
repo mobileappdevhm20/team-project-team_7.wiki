@@ -1,2 +1,2 @@
 # FiTrack
-Sports with your friends!
+Get fit with friends!
