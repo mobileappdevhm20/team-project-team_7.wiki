@@ -1,3 +1,4 @@
+* As a user I want to search for friends.
 * As a user I want to add friends to my friendslist.
 * As a user I want to track my fitness activities.
 * As a user I want to see the progress of my friends.
