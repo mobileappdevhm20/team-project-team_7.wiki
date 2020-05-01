@@ -1,9 +1,23 @@
-* As a user I want to see all my friends.
-    * As a user I want to search for friends.
-    * As a user I want to add friends to my friendslist.
-    * As a user I want to delete friends from my friendslist.
-* As a user I want to track my fitness activities.
-* As a user I want to see the progress of my friends.
-* As a user I want to earn Archievements.
-    * As a user I want to see my earned Archievments.
-    * As a user I want to see what Archievements are available
+# Login 
+The User enters his credentials so the App is able to recognize the unique user.
+# Friendlist
+When opening this view, the user sees all his friends in a list view.
+## Add Friends
+The user adds friends by entering their accountname and clicking add.
+## Remove Friends
+By clicking on an icon in the friendslist, the user is able to remove that user from his friendslist.
+# Track Workouts
+## Choose Workout
+The User chooses from a list of activities what he wants to track.
+## Start Tracking
+By clicking on a start button the tracking of the choosen activity is started.
+## Show Workout Progress
+During tracking the user can see the progress (Information, like distance) of his workout.
+## Finish Tracking
+By clicking on a button the user can finish his current workout.
+# Leaderboards
+This view shows the progress of me and my friends
+# Achievements
+This view shows all achievements.
+## Show earned achiements
+Already earned achiements should be shown in a way so the user knows he already earned those.
