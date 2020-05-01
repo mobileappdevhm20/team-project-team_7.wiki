@@ -21,3 +21,5 @@ This view shows the progress of me and my friends
 This view shows all achievements.
 ## Show earned achiements
 Already earned achiements should be shown in a way so the user knows he already earned those.
+# Show History
+This view shows all the past workouts and some basic informations about those.
