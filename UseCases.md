@@ -1,0 +1,5 @@
+* As a user I want to add friends to my friendslist.
+* As a user I want to track my fitness activities.
+* As a user I want to see the progress of my friends.
+* As a user I want to earn Archievements.
+* As a user I want to see my Archievments.
