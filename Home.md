@@ -1,2 +1,2 @@
 # FiTrack
-_Get fit with friends!_
+> _Get fit with friends!_
