@@ -3,3 +3,4 @@
 * As a user I want to see the progress of my friends.
 * As a user I want to earn Archievements.
 * As a user I want to see my Archievments.
+* As a user I want to see the Leaderboard.
